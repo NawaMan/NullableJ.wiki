@@ -32,4 +32,4 @@ import static nawaman.nullable.NullableJ._as;
 return _whenMatches(string, "^[0-9]+$").map(Integer::parseInt).orElse(-1);
 ```
 
-See below on how to setup a [Gradle](#use-in-gradle-project) or [Maven](#use-in-maven-project) to use NullableJ.
+See how to setup a [[Use in Gradle project]] or [[Use in Maven project]] to use NullableJ.
